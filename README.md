@@ -83,3 +83,13 @@ function getAdaptiveTime() {
 Le badge de difficulté et la couleur du chronomètre suivent le même calcul (`getDifficultyLabel()`), offrant ainsi un retour visuel immédiat aux joueurs.
 
 Le score bénéficie indirectement de cet ajustement : moins de temps disponible réduit la fenêtre permettant d'obtenir le bonus de rapidité. La difficulté influence donc à la fois le temps **et** la valeur potentielle du score.
+## Équipe
+
+| Nom         | Rôle |
+
+| Omar Bouidi | Dev principal |
+| Mohamed Mirdas | Chef de groupe |
+| Abdelghafour Yaoumi  | Dev frontend |
+| Meryem Labied| Dev CSS |
+| Salma Liamani | Développeuse |
+| Yassmine El achir | Développeuse |
