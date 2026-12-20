@@ -4,7 +4,7 @@ Jeu de quiz multijoueur (buzzer local S/D/K/L, manches Paris et Rapidité, Tourn
 
 Projet 3pH — PISTE, Semestre 2, HESTIM, Cycle Ingénieur 2025/2026.
 
-**Démo en ligne** : _(lien Vercel à compléter par le groupe)_
+**Démo en ligne** : [https://questions-pour-un-champion.vercel.app/]_
 
 ## Sommaire
 
