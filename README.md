@@ -88,8 +88,13 @@ Le score bénéficie indirectement de cet ajustement : moins de temps disponible
 | Nom         | Rôle |
 
 | Omar Bouidi | Dev principal |
+
 | Mohamed Mirdas | Chef de groupe |
+
 | Abdelghafour Yaoumi  | Dev frontend |
+
 | Meryem Labied| Dev CSS |
+
 | Salma Liamani | Développeuse |
+
 | Yassmine El achir | Développeuse |
